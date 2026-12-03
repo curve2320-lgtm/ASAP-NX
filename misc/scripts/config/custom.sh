@@ -47,7 +47,7 @@ replace_with_ultrahand() {
 
   rm -rf "$ultra" "$tesla"
 
-  git clone --recursive --quiet -b test \
+  git clone --recursive --quiet -b main \
     https://github.com/Yorunokyujitsu/libultrahand \
     "$ultra" \
     || { echo "[ERROR] clone failed"; exit 1; }
